@@ -1,8 +1,8 @@
 
 var images = [
-    "./image/mahalaxmi temple.jpg",
+    "./image/mahalaxmi-temple.jpg",
     "./image/rankala.jpg",
-    "./image/jotiba temple.jpg"
+    "./image/jotiba-temple.jpg"
 ];
 
 var places = [
