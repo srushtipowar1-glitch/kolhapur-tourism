@@ -20,7 +20,7 @@ function nextImages() {
         index = 0;
     }
 
-    changeImage();
+    changeImages();
 }
 
 function previousImages() {
