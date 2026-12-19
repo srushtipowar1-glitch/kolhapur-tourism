@@ -13,7 +13,7 @@ var places = [
 
 var index = 0;
 
-function nextImage() {
+function nextImages() {
     index++;
 
     if (index >= images.length) {
@@ -23,17 +23,17 @@ function nextImage() {
     changeImage();
 }
 
-function previousImage() {
+function previousImages() {
     index--;
 
     if (index < 0) {
         index = images.length - 1;
     }
 
-    changeImage();
+    changeImages();
 }
 
-function changeImage() {
+function changeImages() {
     document.getElementById("tourismImage").src = images[index];
 
     document.getElementById("placeName").innerHTML = places[index];
